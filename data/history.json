@@ -6013,6 +6013,44 @@
         "price": 9186
       },
       "deep": false
+    },
+    {
+      "ts": "2026-12-04T11:24:51.083Z",
+      "period": "night",
+      "qatar": {
+        "price": 9200,
+        "from": "GRU",
+        "to": "BKK",
+        "departs": "2027-04-11 20:30",
+        "arrives": "2027-04-13 19:05",
+        "stops": 1,
+        "layovers": [
+          "DOH"
+        ],
+        "totalMinutes": 2195,
+        "flightNumbers": [
+          "QR 780",
+          "QR 828"
+        ]
+      },
+      "sellers": [],
+      "insights": {
+        "level": "typical",
+        "typical": [
+          8100,
+          11000
+        ]
+      },
+      "overall": {
+        "price": 9200,
+        "airline": "Qatar Airways",
+        "flightNumber": "QR 780"
+      },
+      "best": {
+        "source": "Qatar Airways (Google Flights)",
+        "price": 9200
+      },
+      "deep": false
     }
   ]
 }
