@@ -6521,6 +6521,11 @@
         "price": 9320
       },
       "deep": false
+    },
+    {
+      "ts": "2026-12-08T07:59:45.943Z",
+      "period": "night",
+      "error": "SerpApi: Google Flights hasn't returned any results for this query."
     }
   ]
 }
