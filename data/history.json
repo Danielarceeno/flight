@@ -6526,6 +6526,57 @@
       "ts": "2026-12-08T07:59:45.943Z",
       "period": "night",
       "error": "SerpApi: Google Flights hasn't returned any results for this query."
+    },
+    {
+      "ts": "2026-12-08T22:17:36.313Z",
+      "period": "morning",
+      "qatar": {
+        "price": 9320,
+        "from": "GRU",
+        "to": "BKK",
+        "departs": "2027-04-11 10:40",
+        "arrives": "2027-04-12 19:05",
+        "stops": 1,
+        "layovers": [
+          "DOH"
+        ],
+        "totalMinutes": 1345,
+        "flightNumbers": [
+          "QR 786",
+          "QR 828"
+        ]
+      },
+      "sellers": [
+        {
+          "name": "Gotogate",
+          "price": 9269
+        },
+        {
+          "name": "Flightnetwork",
+          "price": 9269
+        },
+        {
+          "name": "Qatar Airways",
+          "price": 9320
+        }
+      ],
+      "insights": {
+        "level": "typical",
+        "typical": [
+          8100,
+          11000
+        ]
+      },
+      "overall": {
+        "price": 9320,
+        "airline": "Qatar Airways",
+        "flightNumber": "QR 786"
+      },
+      "best": {
+        "source": "Gotogate",
+        "price": 9269
+      },
+      "deep": true
     }
   ]
 }
