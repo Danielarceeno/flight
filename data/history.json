@@ -6733,6 +6733,11 @@
       },
       "decolar": 9254,
       "deep": true
+    },
+    {
+      "ts": "2026-12-10T06:29:32.164Z",
+      "period": "afternoon",
+      "error": "SerpApi: Google Flights hasn't returned any results for this query."
     }
   ]
 }
