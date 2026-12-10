@@ -6653,6 +6653,86 @@
         "price": 9320
       },
       "deep": false
+    },
+    {
+      "ts": "2026-12-10T01:23:32.065Z",
+      "period": "morning",
+      "qatar": {
+        "price": 9473,
+        "from": "GRU",
+        "to": "BKK",
+        "departs": "2027-04-11 10:40",
+        "arrives": "2027-04-12 19:05",
+        "stops": 1,
+        "layovers": [
+          "DOH"
+        ],
+        "totalMinutes": 1345,
+        "flightNumbers": [
+          "QR 786",
+          "QR 828"
+        ]
+      },
+      "sellers": [
+        {
+          "name": "Mytrip",
+          "price": 9239
+        },
+        {
+          "name": "Decolar",
+          "price": 9254
+        },
+        {
+          "name": "Flightnetwork",
+          "price": 9422
+        },
+        {
+          "name": "Gotogate",
+          "price": 9422
+        },
+        {
+          "name": "Qatar Airways",
+          "price": 9473
+        },
+        {
+          "name": "Expedia",
+          "price": 9473
+        },
+        {
+          "name": "Trip.com",
+          "price": 9482
+        },
+        {
+          "name": "Booking.com",
+          "price": 9635
+        },
+        {
+          "name": "Kiwi.com",
+          "price": 13251
+        },
+        {
+          "name": "123Milhas",
+          "price": 23793
+        }
+      ],
+      "insights": {
+        "level": "typical",
+        "typical": [
+          8100,
+          11000
+        ]
+      },
+      "overall": {
+        "price": 9473,
+        "airline": "Qatar Airways",
+        "flightNumber": "QR 786"
+      },
+      "best": {
+        "source": "Mytrip",
+        "price": 9239
+      },
+      "decolar": 9254,
+      "deep": true
     }
   ]
 }
