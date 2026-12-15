@@ -1,11 +1,14 @@
 name: Monitor GRU → BKK (Qatar / Decolar)
 
 on:
-  schedule:
-    # Horário de Brasília (UTC-3, sem horário de verão): 08h, 14h e 20h
-    - cron: '0 11 * * *'
-    - cron: '0 17 * * *'
-    - cron: '0 23 * * *'
+  # Agendamento automático desativado: o monitor só roda manualmente
+  # (Actions → "Monitor GRU → BKK" → Run workflow).
+  # Para reativar, restaure o bloco abaixo:
+  # schedule:
+  #   # Horário de Brasília (UTC-3, sem horário de verão): 08h, 14h e 20h
+  #   - cron: '0 11 * * *'
+  #   - cron: '0 17 * * *'
+  #   - cron: '0 23 * * *'
   workflow_dispatch: {}
 
 permissions:
